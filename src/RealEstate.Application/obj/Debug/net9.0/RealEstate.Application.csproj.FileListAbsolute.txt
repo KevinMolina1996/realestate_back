@@ -1,0 +1,15 @@
+/Users/tucash/Documents/personal/test/RealEstate/src/RealEstate.Application/bin/Debug/net9.0/RealEstate.Application.deps.json
+/Users/tucash/Documents/personal/test/RealEstate/src/RealEstate.Application/bin/Debug/net9.0/RealEstate.Application.dll
+/Users/tucash/Documents/personal/test/RealEstate/src/RealEstate.Application/bin/Debug/net9.0/RealEstate.Application.pdb
+/Users/tucash/Documents/personal/test/RealEstate/src/RealEstate.Application/bin/Debug/net9.0/RealEstate.Domain.dll
+/Users/tucash/Documents/personal/test/RealEstate/src/RealEstate.Application/bin/Debug/net9.0/RealEstate.Domain.pdb
+/Users/tucash/Documents/personal/test/RealEstate/src/RealEstate.Application/obj/Debug/net9.0/RealEstate.Application.csproj.AssemblyReference.cache
+/Users/tucash/Documents/personal/test/RealEstate/src/RealEstate.Application/obj/Debug/net9.0/RealEstate.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tucash/Documents/personal/test/RealEstate/src/RealEstate.Application/obj/Debug/net9.0/RealEstate.Application.AssemblyInfoInputs.cache
+/Users/tucash/Documents/personal/test/RealEstate/src/RealEstate.Application/obj/Debug/net9.0/RealEstate.Application.AssemblyInfo.cs
+/Users/tucash/Documents/personal/test/RealEstate/src/RealEstate.Application/obj/Debug/net9.0/RealEstate.Application.csproj.CoreCompileInputs.cache
+/Users/tucash/Documents/personal/test/RealEstate/src/RealEstate.Application/obj/Debug/net9.0/RealEsta.ABD55878.Up2Date
+/Users/tucash/Documents/personal/test/RealEstate/src/RealEstate.Application/obj/Debug/net9.0/RealEstate.Application.dll
+/Users/tucash/Documents/personal/test/RealEstate/src/RealEstate.Application/obj/Debug/net9.0/refint/RealEstate.Application.dll
+/Users/tucash/Documents/personal/test/RealEstate/src/RealEstate.Application/obj/Debug/net9.0/RealEstate.Application.pdb
+/Users/tucash/Documents/personal/test/RealEstate/src/RealEstate.Application/obj/Debug/net9.0/ref/RealEstate.Application.dll

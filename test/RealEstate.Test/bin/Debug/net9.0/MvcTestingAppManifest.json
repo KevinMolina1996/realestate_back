@@ -1,0 +1,5 @@
+{
+  "RealEstate.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/tucash\/Documents\/personal\/test\/RealEstate\/src\/RealEstate.Application",
+  "RealEstate.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/tucash\/Documents\/personal\/test\/RealEstate\/src\/RealEstate.Domain",
+  "RealEstate.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/tucash\/Documents\/personal\/test\/RealEstate\/src\/RealEstate.Infrastructure"
+}
